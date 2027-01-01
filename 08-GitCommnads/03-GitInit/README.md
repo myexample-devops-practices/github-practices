@@ -4,6 +4,8 @@ echo "# My-Project" >> README.md
 # Step 2: Initialize Git repository
 git init
 
+git init -b main
+
 # Step 3: Add README.md to staging
 git add README.md
 
